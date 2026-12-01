@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Verification of a Differential Equation | MathsLearn</title><link rel="stylesheet" href="style.css"><script>MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script></head>
+<body><header class="site-header"><a class="brand" href="index.html">Maths<span>Learn</span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav-links"><a href="index.html">Home</a><a class="active" href="mathematics.html">Mathematics</a><a href="blog.html">Blog</a></nav></header>
+<main><article class="article">
+<a class="text-link" href="mathematics.html">← Back to Mathematics</a><div class="eyebrow">DIFFERENTIAL EQUATIONS · BEGINNER</div><h1>Verification of a differential equation</h1><p class="lead">A step-by-step example showing how to verify that a proposed function satisfies a differential equation.</p>
+<h2>1. Given function</h2><p>Consider the function:</p><div class="equation">\\(y=x^m\\)</div>
+<h2>2. Find the derivatives</h2><p>Differentiate once with respect to \\(x\\):</p><div class="equation">\\(\\frac{dy}{dx}=mx^{m-1}\\)</div><p>Differentiate again:</p><div class="equation">\\(\\frac{d^2y}{dx^2}=m(m-1)x^{m-2}\\)</div>
+<h2>3. Differential equation</h2><div class="equation">\\(x^2\\frac{d^2y}{dx^2}-mx\\frac{dy}{dx}+my=0\\)</div>
+<h2>4. Substitute</h2><div class="equation">\\(x^2[m(m-1)x^{m-2}]-mx[mx^{m-1}]+mx^m\\)</div>
+<h2>5. Simplify</h2><div class="equation">\\(=m(m-1)x^m-m^2x^m+mx^m\\)</div><div class="equation">\\(=x^m[m(m-1)-m^2+m]\\)</div><div class="equation">\\(=x^m[m^2-m-m^2+m]=0\\)</div>
+<div class="callout"><strong>Conclusion</strong><p>The left-hand side simplifies to zero. Therefore, \\(y=x^m\\) satisfies the given differential equation (on its domain).</p></div>
+<p class="note">Learning note: This example assumes the stated differential equation and function. Always substitute the derivatives into the original equation to verify a proposed solution.</p>
+</article></main><footer><a class="brand footer-brand" href="index.html">Maths<span>Learn</span></a><small>© <span id="year"></span> MathsLearn</small></footer><script src="script.js"></script></body></html>
