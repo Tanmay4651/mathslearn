@@ -1,0 +1,12 @@
+[
+  {
+    "id": "welcome-to-mathslearn",
+    "title": "Welcome to MathsLearn",
+    "category": "Mathematics",
+    "date": "2026-12-01",
+    "author": "MathsLearn",
+    "excerpt": "An introduction to this space for learning, curiosity and clear explanations.",
+    "file": "articles/welcome-to-mathslearn.md",
+    "featured": true
+  }
+]
